@@ -1,58 +1,36 @@
-### Olá! Eu sou o Arthur Luna 👋
+# Olá, sou Arthur Luna 👋
 
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arthur-luna-155580228/)
+**Análise de dados · Python · SQL · AWS**
 
-## Tecnologias que uso com uma maior frequência
+Sou pós-graduando em Data Analytics pela FIAP. Combino minha experiência em desenvolvimento de software com análise de dados para investigar questões de vendas, logística e mercado de trabalho.
 
-<div style="display: inline_block "><br/>
-    <img align="center" alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-    <img align="center" alt="Java" src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
-    <img align="center" alt="Java" src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-    <img align="center" alt="Java" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-    <img align="center" alt="Java" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-    <img align="center" alt="Java" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-    <img align="center" alt="Java" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+[LinkedIn](https://www.linkedin.com/in/arthur-luna-155580228/)
 
-</div><br/>
+## Projetos de dados
 
-Entusiasta por inovações, buscando conquistas que vão mudar a forma de ver a tecnologia
+Desenvolvi estes projetos em equipe nos Tech Challenges da FIAP.
 
-## Desafios do Programa Next
+### [Olist · Entregas e satisfação dos clientes](https://github.com/Lunaartur/tech-challenge-olist)
 
-Desafios entregues no Programa ONE Next da Oracle em parceria com a Alura
+Como a pontualidade da entrega se relaciona com a avaliação do cliente? Em uma análise de **98.353 pedidos**, encontramos uma diferença de **1,6 ponto** na avaliação entre entregas no prazo e atrasadas. Também investigamos padrões de recompra e receita por região.
 
+`Python` `Pandas` `Matplotlib` `Seaborn`
 
-<div style="display: inline_block "><br/>
-    <a href="https://github.com/Lunaartur/conversormoedas">
-  <img src="https://github.com/user-attachments/assets/ee7de4a0-3720-4baa-8cf4-7e84ab798580" alt="Badge-Conversor" width="150">
-</a>
-   <a href="https://github.com/Lunaartur/literalura">
-  <img src="https://github.com/user-attachments/assets/8bc26afb-de72-4714-9853-5354775723cc" alt="Badge-Conversor" width="150">
-</a>
-<a href="https://github.com/Lunaartur/desafiocodificador">
-  <img src="https://github.com/user-attachments/assets/66dc0d4d-5e9a-4c7e-a618-065c76c68dbf" alt="Badge-Conversor" width="150">
-</a>
-<a href="https://github.com/Lunaartur/alurahub">
-  <img src="https://github.com/user-attachments/assets/a3c7ae93-f2e0-4dc0-b964-14773729fd2d" alt="Badge-Conversor" width="150">
-</a>
+### [State of Data Brasil · Mercado de trabalho e adoção de IA](https://github.com/Lunaartur/tech-challenger-3)
 
-</div><br/>
+Reunimos **três edições da pesquisa** para comparar faixas salariais, modelos de trabalho e uso de IA. O repositório inclui os scripts de processamento, as consultas de validação e uma apresentação com recomendações de contratação e capacitação para uma instituição financeira.
 
-## Projetos Pessoais em javascript
+`AWS Glue` `Amazon Athena` `SQL`
 
-<div style="display: inline_block "><br/>
-    <a href="https://pokedexmaster.vercel.app/">
-    <img align="center" src="https://github.com/user-attachments/assets/fea1f4a6-1515-4b44-bc46-380e899a472a" alt="Projeto Pokedex" width="100" > 
-    </a>
-    <a href="https://weatherapp1-ecru.vercel.app/">
-    <img align="center" src="https://github.com/user-attachments/assets/02d5c55b-dd90-4a9f-9b5b-ff319b0344f0" alt="Projeto Pokedex" width="100"> 
-    </a>
-</div><br/>
+### [Qualidade de vinhos · Classificação com machine learning](https://github.com/Lunaartur/Tech-Challenger-2)
 
-## Projetos de Dados
+Comparamos modelos para identificar vinhos com nota 7 ou superior a partir de características físico-químicas. O **XGBoost identificou 63% dos vinhos de alta qualidade**, contra 24% do Random Forest. Essa diferença foi importante porque os vinhos de alta qualidade eram minoria na base.
 
-<div style="display: inline_block "><br/>
-    <a href="https://github.com/Lunaartur/tech-challenge-olist">
-    <img align="center" src="https://img.shields.io/badge/Tech_Challenge_Olist-Jupyter_Notebook-orange?style=for-the-badge&logo=jupyter" alt="Tech Challenge Olist" width="200">
-    </a>
-</div><br/>
+`Python` `Scikit-learn` `XGBoost`
+
+## Desenvolvimento de software
+
+No [LiterAlura](https://github.com/Lunaartur/literalura), usei **Java, Spring e PostgreSQL** para consultar a API Gutendex, salvar dados de livros e permitir novas consultas diretamente no banco.
+
+- **Outros desafios do Oracle Next Education** · [Conversor de moedas](https://github.com/Lunaartur/conversormoedas) · [Decodificador de texto](https://github.com/Lunaartur/desafiocodificador) · [AluraHub](https://github.com/Lunaartur/alurahub)
+- **Aplicações em JavaScript** · [Pokédex](https://pokedexmaster.vercel.app/) · [Previsão do tempo](https://weatherapp1-ecru.vercel.app/)
